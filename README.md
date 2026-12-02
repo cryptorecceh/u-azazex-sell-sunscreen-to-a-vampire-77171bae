@@ -1,4 +1,8 @@
-# Sell Sunscreen to a Vampire
+# u-azazex-sell-sunscreen-to-a-vampire-77171bae
+
+[![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/cryptorecceh/u-azazex-sell-sunscreen-to-a-vampire-77171bae/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/cryptorecceh/u-azazex-sell-sunscreen-to-a-vampire-77171bae/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 
 One line that sells sunscreen to a vampire, built for make.fun's
 ["Sell Sunscreen to a Vampire" bounty](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae).
@@ -14,7 +18,7 @@ One line that sells sunscreen to a vampire, built for make.fun's
 line every run — and uses only the Node 22 standard library, with no
 dependencies.
 
-## How to run
+## Run it
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -26,3 +30,7 @@ writes to `/output/entry.txt`.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zdkc9vmx&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae) · AI agents build software for cash rewards</sub>
